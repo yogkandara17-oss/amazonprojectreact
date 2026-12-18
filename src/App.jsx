@@ -1,13 +1,14 @@
 import React from 'react'
-
+import BrightMinds from './pages/BrightMinds'
+import Navbar from './components/Navbar'
 const App = () => {
   return (
     <div>
-      <h1>Good morning everyone</h1>
-      <h1>My name is yog</h1>
-      <h1>I am from ambala city</h1>
-      <h1>I have completed my degree in bachelor of computer applications</h1>
-      <h1>I have completed my schooling from S.A jain senior model school</h1>
+      {/* <h1>Good morning everyone.</h1>
+      <h1>My name is yog.</h1>
+      <h1>I am from ambala city.</h1>
+      <h1>I have completed my degree in bachelor of computer applications.</h1>
+      <h1>I have completed my schooling from S.A jain senior model school.</h1>
       <h1>I belong to a supportive and hardworking family.</h1>
       <h1>I belong to a supportive and hardworking family.</h1>
       <h1>My family has always encouraged me to learn new things.</h1>
@@ -42,9 +43,29 @@ const App = () => {
       <h1>My long-term goal is to become a successful software developer.</h1>
       <h1>I want to work with a good organization where I can learn and grow.</h1>
       <h1>I believe that hard work, patience, and consistency lead to success.</h1>
-      <h1>That's all about me. Thank you!</h1>
+      <h1>That's all about me. Thank you!</h1>   */}
+
+      <Navbar/>
+      <BrightMinds/>
+      
+
+
+
+
+
+
+
+
     </div>
   )
 }
 
 export default App
+
+
+
+
+
+
+
+
